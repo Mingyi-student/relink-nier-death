@@ -18,6 +18,11 @@ This project reimagines Nier and Death in Granblue Fantasy: Relink by replacing 
 - The locally tested build and the portable playback component are distinct; playback on a separate computer and multiplayer compatibility have not been verified.
 - Offline single-player use is the intended test scenario.
 
+## Download / 下载
+
+- [v1.0.0 (496BB) — Full Release](https://github.com/Mingyi-student/relink-nier-death/releases/tag/v1.0.0-496bb)
+- [完整安装包 / Full installation ZIP](https://github.com/Mingyi-student/relink-nier-death/releases/download/v1.0.0-496bb/Nier_Death_Relink_496BB_Final.zip)
+
 ## Dependencies / 依赖
 
 - [Reloaded-II](https://github.com/Reloaded-Project/Reloaded-II)
@@ -25,9 +30,9 @@ This project reimagines Nier and Death in Granblue Fantasy: Relink by replacing 
 
 ## Distribution / 发布说明
 
-This repository is the project information and future release hub. No game files, licensed character assets, recordings, or game audio are included in this repository. Any downloadable release will require an appropriate rights and compatibility review.
+The full installation package is available as a GitHub Release asset (not committed to Git). Download the ZIP and SHA256SUMS.txt below. No complete game executable or game installation is distributed.
 
-本仓库用于项目介绍、版本记录及后续发布。商业游戏素材的公开分发需取得相应授权；本仓库目前不包含完整游戏资源或可安装模组包。
+本仓库用于项目介绍、版本记录和发布。完整模组包通过 Release 附件提供，不包含游戏本体。
 
 ## Credits / 致谢
 
